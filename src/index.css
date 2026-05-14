@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+@theme {
+  /* Defining your custom accent colors */
+  --color-accent: #7c3aed;
+  --color-accent-2: #2563eb;
+  
+  /* Setting the default font family */
+  --font-plus-jakarta: "Plus Jakarta Sans", ui-sans-serif, system-ui;
+}
+
+/* 1. Import Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap');
+
+@layer base {
+  :root {
+    /* 2. Global Background and Text Colors */
+    background-color: #05050a;
+    color: #f1f1f1;
+    font-family: var(--font-plus-jakarta);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  /* 3. Custom Scrollbar Styles */
+  ::-webkit-scrollbar {
+    width: 6px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: #05050a;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: #7c3aed;
+    border-radius: 10px;
+  }
+
+  /* Firefox support */
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: #7c3aed #05050a;
+  }
+}
